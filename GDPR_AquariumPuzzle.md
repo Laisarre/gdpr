@@ -14,7 +14,7 @@ For data protection inquiries and to exercise your GDPR rights, please contact t
 
 **What information does the Application obtain and how is it used?**
 
-The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. Any data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob), as described below.
+The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. Any data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob) and by Firebase services used for app diagnostics and analytics (Firebase Crashlytics and Firebase Analytics), as described below.
 
 **Legal basis for processing your personal data**
 
@@ -36,6 +36,8 @@ If the Application uses automated decision-making, including profiling, that pro
 **What information does the Application collect automatically?**
 
 In addition, the Application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile device's unique device ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browsers you use, and information about the way you use the Application.
+
+The Application uses Firebase Crashlytics and Firebase Analytics to help diagnose crashes and understand how the Application is used, which involves collecting crash logs, diagnostic data, and app interaction data (such as which features are used and how the app performs). This data is processed by Firebase (a Google service) on the Service Provider's behalf and is not sold or used by Firebase for its own independent purposes. Google AdMob separately uses advertising identifiers and device information to deliver and measure advertising; unlike Firebase, this data may be used by Google for its own advertising purposes. Where a Google User Messaging Platform (UMP) consent form is shown to you (for example, in the European Economic Area, UK, or Switzerland), you can choose whether to allow this advertising-related data collection at any time via the Application's privacy settings. You can also reset or opt out of your device's advertising identifier at any time through your device's operating system settings.
 
 **Does the Application collect precise real time location information of the device?**
 
@@ -63,6 +65,7 @@ Please note that the Application utilizes third-party services that have their o
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [AdMob](https://policies.google.com/technologies/partner-sites)
+*   [Firebase (Crashlytics & Analytics)](https://firebase.google.com/support/privacy)
 *   [Unity](https://unity3d.com/legal/privacy-policy)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
@@ -83,7 +86,7 @@ To request deletion of your personal data, withdraw consent, or exercise any of 
 
 The Application stores your game progress and settings locally on your device. This data remains on your device until you delete it or uninstall the Application, and it is not transmitted to or retained on the Service Provider's servers.
 
-Data collected automatically by third-party services (such as advertising identifiers via Google AdMob) is retained by those third parties in accordance with their own privacy policies. You can manage this through the consent options shown in the Application and through the third-party policies linked above.
+Data collected automatically by third-party services (such as advertising identifiers via Google AdMob, or diagnostic and app interaction data via Firebase Crashlytics and Firebase Analytics) is retained by those third parties in accordance with their own privacy policies. Firebase generally retains this data for up to 90 days before automatic deletion, unless a different retention period is configured. You can manage this through the consent options shown in the Application and through the third-party policies linked above.
 
 You have the right to request deletion of your personal data at any time, except where retention is required by law. To make such a request, contact the Service Provider at lifgaldur@gmail.com.
 
@@ -113,7 +116,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at lifgaldur@gmail.com.
 
-This privacy policy is effective as of 2026-08-12
+This privacy policy is effective as of 2026-08-23
 
 **What are your GDPR data protection rights?**
 
