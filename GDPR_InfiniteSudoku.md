@@ -14,7 +14,7 @@ For data protection inquiries and to exercise your GDPR rights, please contact t
 
 **What information does the Application obtain and how is it used?**
 
-The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. Any data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob), by Google Play Billing for optional in-app purchases, and by Firebase services used for app diagnostics and analytics (Firebase Crashlytics and Firebase Analytics), as described below.
+The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. You may optionally sign in with Google Play Games Services to back up and synchronize your game progress across devices (Saved Games). Any other data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob), by Google Play Billing for optional in-app purchases, and by Firebase services used for app diagnostics and analytics (Firebase Crashlytics and Firebase Analytics), as described below.
 
 **Legal basis for processing your personal data**
 
@@ -86,7 +86,7 @@ To request deletion of your personal data, withdraw consent, or exercise any of 
 
 **What is the data retention policy and how can you manage your information?**
 
-The Application stores your game progress and settings locally on your device. This data remains on your device until you delete it or uninstall the Application, and it is not transmitted to or retained on the Service Provider's servers.
+The Application stores your game progress and settings locally on your device. If you choose to sign in with Google Play Games Services, your game progress and settings are also backed up to Google Play Games Saved Games associated with your Google Play Games Player ID so you can restore your progress across devices. This data is not transmitted to or stored on the Service Provider's own servers.
 
 Data collected automatically by third-party services (such as advertising identifiers via Google AdMob, or diagnostic and app interaction data via Firebase Crashlytics and Firebase Analytics) is retained by those third parties in accordance with their own privacy policies. Firebase generally retains this data for up to 90 days before automatic deletion, unless a different retention period is configured. You can manage this through the consent options shown in the Application and through the third-party policies linked above.
 
@@ -94,7 +94,9 @@ You have the right to request deletion of your personal data at any time, except
 
 **Data Deletion**
 
-You can request deletion of your personal data by contacting the Service Provider at lifgaldur@gmail.com. The Service Provider will process your request within the timeframes required by applicable law.
+You can delete your locally stored progress at any time via Settings -> Reset all data inside the Application or by uninstalling the Application. If you signed in with Google Play Games Services, you can also delete your cloud-saved game data directly through the Google Play Games app (Settings -> Delete Play Games account & data -> Delete individual game data) or via Reset all data while signed in.
+
+You can also request deletion of your personal data by contacting the Service Provider at lifgaldur@gmail.com. The Service Provider will process your request within the timeframes required by applicable law.
 
 Upon verification of your identity, the Service Provider will delete your personal data from its systems, except where retention is required for legal compliance or legitimate business purposes.
 
