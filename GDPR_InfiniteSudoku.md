@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy is applicable to the Aquarium Puzzle app for mobile devices, together with any related services operated by Feliks Devlin (collectively, the "Application"). Feliks Devlin is hereinafter referred to as the "Service Provider".
+This privacy policy is applicable to the Infinite Sudoku app for mobile devices, together with any related services operated by Feliks Devlin (collectively, the "Application"). Feliks Devlin is hereinafter referred to as the "Service Provider".
 
 **Data Controller Information**
 
@@ -14,7 +14,7 @@ For data protection inquiries and to exercise your GDPR rights, please contact t
 
 **What information does the Application obtain and how is it used?**
 
-The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. Any data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob) and by Firebase services used for app diagnostics and analytics (Firebase Crashlytics and Firebase Analytics), as described below.
+The Application does not require registration or an account, and does not ask you to provide personal information such as your name or email address in order to use it. Any data described in this policy is collected automatically, primarily by the third-party advertising service (Google AdMob), by Google Play Billing for optional in-app purchases, and by Firebase services used for app diagnostics and analytics (Firebase Crashlytics and Firebase Analytics), as described below.
 
 **Legal basis for processing your personal data**
 
@@ -118,7 +118,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at lifgaldur@gmail.com.
 
-This privacy policy is effective as of 2026-08-23
+This privacy policy is effective as of 2026-12-26
 
 **What are your GDPR data protection rights?**
 
