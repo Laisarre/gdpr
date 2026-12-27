@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy is applicable to the Infinite Sudoku app for mobile devices, together with any related services operated by Feliks Devlin (collectively, the "Application"). Feliks Devlin is hereinafter referred to as the "Service Provider".
+This privacy policy is applicable to the Sudoku Expanse app for mobile devices, together with any related services operated by Feliks Devlin (collectively, the "Application"). Feliks Devlin is hereinafter referred to as the "Service Provider".
 
 **Data Controller Information**
 
